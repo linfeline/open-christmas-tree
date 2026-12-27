@@ -1,0 +1,4 @@
+Three.js 0.160.0 and selected examples, MIT (three-LICENSE.txt).
+MediaPipe Tasks Vision 0.10.3, Google, Apache 2.0 (Apache-2.0.txt).
+Hand Landmarker float16 v1
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
