@@ -1,0 +1,17 @@
+.env
+.env.*
+*.key
+*.pem
+*.sqlite*
+node_modules/
+__pycache__/
+.codex/
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+validation-shots*/
+listing-assets/
+*.mp4
+*.mov
+*.log
