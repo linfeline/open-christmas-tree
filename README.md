@@ -2,15 +2,17 @@
 
 张开手，圣诞树散成一片星光。握拳，星光又聚成树。比个耶，拆开树下的礼盒，读一封写给你的贺卡。
 
-**[点亮圣诞树](https://linfeline.github.io/open-christmas-tree/)** · [观看 23 秒演示](https://linfeline.github.io/open-christmas-tree/docs/preview.mp4) · [下载完整源码](https://github.com/linfeline/open-christmas-tree/archive/refs/heads/main.zip) · [下载单文件观赏版](https://github.com/linfeline/open-christmas-tree/raw/refs/heads/main/standalone.html)
+**[点亮圣诞树](https://linfeline.github.io/open-christmas-tree/)** · [观看 23 秒演示 · GitHub Pages](https://linfeline.github.io/open-christmas-tree/docs/preview.mp4) · [下载完整源码](https://github.com/linfeline/open-christmas-tree/archive/refs/heads/main.zip) · [下载单文件观赏版](https://github.com/linfeline/open-christmas-tree/raw/refs/heads/main/standalone.html)
 
 [![拆开礼盒，读一张圣诞贺卡。点击观看演示](docs/gift.webp)](https://linfeline.github.io/open-christmas-tree/docs/preview.mp4)
+
+[在 GitHub 仓库中查看或下载演示视频](docs/preview.mp4)
 
 ## 选一棵喜欢的树
 
 | 鎏金星河 | 冰晶螺旋 |
 | :---: | :---: |
-| ![金色粒子树](docs/gold.webp) | ![冰蓝螺旋树](docs/ice.webp) |
+| ![金色粒子树](docs/golden-tree.jpg) | ![冰蓝螺旋树](docs/ice.webp) |
 | **玫瑰心愿** | **雪夜松林** |
 | ![粉色爱心](docs/rose.webp) | ![雪松绿圣诞树](docs/pine.webp) |
 

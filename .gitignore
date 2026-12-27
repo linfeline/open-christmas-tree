@@ -29,4 +29,5 @@ images/*
 *.webp
 !assets/winter/*.jpg
 !docs/*.webp
+!docs/golden-tree.jpg
 !docs/preview.mp4
